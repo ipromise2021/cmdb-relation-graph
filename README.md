@@ -4,6 +4,10 @@
 
 This is a lightweight **CMDB relation graph editor** built with **Vue 3** and **AntV X6**. It helps visualize configuration items, IT assets, dependency topology, service relationships, and infrastructure links.
 
+## Preview
+
+![CMDB Relation Graph editor preview](docs/images/cmdb-relation-graph.jpg)
+
 ## Keywords
 
 CMDB, relation graph, dependency graph, topology, network topology, asset management, configuration management, configuration item, AntV X6, Vue 3, graph editor, relationship editor, 运维配置管理, 配置项关系图, 资产关系拓扑.
