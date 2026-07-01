@@ -1,0 +1,42 @@
+{
+  "name": "cmdb-relation-graph",
+  "version": "0.1.0",
+  "description": "A Vue 3 and AntV X6 CMDB relation graph editor for visualizing assets, dependencies, topology, and configuration item relationships.",
+  "private": false,
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "cmdb",
+    "relation-graph",
+    "dependency-graph",
+    "topology",
+    "asset-management",
+    "configuration-management",
+    "configuration-item",
+    "antv-x6",
+    "x6",
+    "vue3",
+    "vue",
+    "network-topology",
+    "graph-editor",
+    "relationship-editor",
+    "运维",
+    "配置管理",
+    "关系图"
+  ],
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "test": "vitest run --threads=false"
+  },
+  "dependencies": {
+    "@antv/x6": "^2.18.1",
+    "@antv/x6-vue-shape": "^2.1.2",
+    "vue": "^3.5.17"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.6.2",
+    "vite": "^4.5.3",
+    "vitest": "^0.34.6"
+  }
+}
